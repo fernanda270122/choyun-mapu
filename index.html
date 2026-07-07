@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Choyün Mapu</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- HEADER / NAV -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo"><img src="assets/general/logo.jpg" alt="Logo Grupo Guías y Scouts Choyün Mapu" class="logo__img"> Choyün Mapu</a>
+      <nav class="nav" id="nav">
+        <a href="#inicio">Inicio</a>
+        <div class="nav-item dropdown">
+          <button class="dropdown__toggle" aria-expanded="false">
+            Unidades <span class="dropdown__arrow">▾</span>
+          </button>
+          <div class="dropdown__menu">
+            <a href="unidades/manada-lince.html">Manada Lince</a>
+            <a href="unidades/bandada-omilen-antu-nehuen.html">Bandada Omilen Antu Nehuen</a>
+            <a href="unidades/compania-dona-javiera-carrera.html">Compañía Doña Javiera Carrera</a>
+            <a href="unidades/tropa-aucapan.html">Tropa Aucapan</a>
+            <a href="unidades/avanzada-namunchoyke.html">Avanzada Namunchoyke</a>
+            <a href="unidades/clan-caufolikan.html">Clan Caufolikan</a>
+          </div>
+        </div>
+        <a href="#nosotros">Sobre Nosotros</a>
+        <div class="nav-item dropdown">
+          <button class="dropdown__toggle" aria-expanded="false">
+            Actividades <span class="dropdown__arrow">▾</span>
+          </button>
+          <div class="dropdown__menu">
+            <a href="actividades/armado-de-campamento.html">Armado de campamento</a>
+            <a href="actividades/orientacion-con-brujula.html">Orientación con brújula</a>
+            <a href="actividades/seguimiento-de-pistas.html">Seguimiento de pistas</a>
+            <a href="actividades/contrucciones-y-amarres.html">Contrucciones y amarres</a>
+            <a href="actividades/proyectos-de-servicios-comunitarios.html">Proyectos de servicios comunitarios</a>
+            <a href="actividades/pistas-y-claves.html">Pistas y claves</a>
+            <a href="actividades/cocina.html">Cocina</a>
+            <a href="actividades/nudos-y-amarres.html">Nudos y amarres</a>
+          </div>
+        </div>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO / INICIO -->
+  <section id="inicio" class="hero hero--home">
+    <div class="container hero__inner">
+      <h1>Choyün Mapu</h1>
+      <h2>Grupo de Guías y Scouts</h2>
+      <p class="hero__subtitle">Donde nace la patria</p>
+    </div>
+  </section>
+
+  <!-- UNIDADES -->
+  <section id="servicios" class="section">
+    <div class="container">
+      <h2 class="section__title">Unidades</h2>
+      <p class="section__subtitle">Conoce nuestras ramas, organizadas por rango etario.</p>
+
+      <div class="cards">
+        <div class="card">
+          <div class="card__icon">✦</div>
+          <h3>Ramas Menores</h3>
+          <p>Niños y niñas de 7 a 11 años
+            <h4>¿Cuál es el enfoque?</h4>
+            <p></p>Mediante el "aprender haciendo" se busca que
+            desarrollen destrezas de interacción social y autonomía básica en un entorno
+            de exploración segura.</p>
+          <div class="card__links">
+            <a class="btn-unidad btn-unidad--manada" href="unidades/manada-lince.html">Manada</a>
+            <a class="btn-unidad btn-unidad--golo" href="unidades/bandada-omilen-antu-nehuen.html">Golos</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card__icon">✦</div>
+          <h3>Ramas Medias</h3>
+          <p>Niños y niñas de 11 a 15 años </p>
+          <h4>¿Cuál es el enfoque?</h4>
+          <p></p>Potenciar la identidad y autonomía en la toma de desiciones, transformando la vida
+            al aire libre en una ocipacion que entrena la resolucion de problemas y el liderazgo grupal
+          </p>
+          <div class="card__links">
+            <a class="btn-unidad btn-unidad--scouts" href="unidades/tropa-aucapan.html">Scouts</a>
+            <a class="btn-unidad btn-unidad--guias" href="unidades/compania-dona-javiera-carrera.html">Guías</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card__icon">✦</div>
+          <h3>Ramas Mayores</h3>
+          <p>Jovenes y Adolescentes de 15 a 21 años</p>
+          <h4>¿Cuál es el enfoque?</h4>
+          <p></p>Transforma el servicio y la autogestión en ocupaciones significativas que consolidan
+            el proyecto de vida y la transición hacia una autonomía adulta responsable.
+          </p>
+          <div class="card__links">
+            <a class="btn-unidad btn-unidad--avanzada" href="unidades/avanzada-namunchoyke.html">Avanzada</a>
+            <a class="btn-unidad btn-unidad--clan" href="unidades/clan-caufolikan.html">Clan</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE NOSOTROS -->
+  <section id="nosotros" class="section section--alt">
+    <div class="container about">
+      <div class="about__text">
+        <h2 class="section__title">Sobre Nosotros</h2>
+        <p>Choyün Mapu nace en 2017 con el objetivo de expandir el escultismo a los diversos sectores de nuestra comuna.</p>
+        <p>Buscamos brindar un espcaio de esparcimiento seguro y saludable donde los niños, niñas y jovenes puedan conectar con su entorno 
+          y desarrollar un liderazgo basado en el respeto por la naturaleza y el servicio desinteresado</p>
+        <p>Nuestra propuesta educativa integra la vidsa al aire libre con el recate de la identidad local, formando jovenes
+          que valoran y proyectan con orgullo nuestra herencia histórica
+        </p>
+      </div>
+      <div class="about__stats">
+        <div class="stat">
+          <button class="stat__toggle" aria-expanded="false">
+            <span class="stat__num">9años</span>
+            <span class="stat__label">Junto a la comunidad esde 2017</span>
+            <span class="stat__arrow">▾</span>
+          </button>
+          <div class="stat__details">
+            <p>[Detalle adicional]</p>
+          </div>
+        </div>
+        <div class="stat">
+          <button class="stat__toggle" aria-expanded="false">
+            <span class="stat__num">70</span>
+            <span class="stat__label">Beneficiarios,</span>
+            <span class="stat__label">Niños, niñas y jovenes</span>
+            <span class="stat__arrow">▾</span>
+          </button>
+          <div class="stat__details">
+            <p>Familia unida por el escultismo, la tradición, el aprendizaje y las ganas de hacer un mundo mejor</p>
+          </div>
+        </div>
+        <div class="stat">
+          <button class="stat__toggle" aria-expanded="false">
+            <span class="stat__num">1°</span>
+            <span class="stat__label">Sello verde nacional
+              Durante el 2024 trabajamos arduamente para ontenber este logro como Grupo
+              siendo entregado el 8 de enero del 2025.
+            </span>
+            <span class="stat__arrow">▾</span>
+          </button>
+          <div class="stat__details">
+            <p>El contacto con la naturaleza y la vida al aire libre nos presenta desafíos que permiten a niñas,
+              niños y jóvenes a equilibrar su cuerpo, desarrollar sus capacidades físicas, mantener y fortalecer su salud,
+              desplegar sus aptitudes creativas, ejercer espontáneamente su libertad, crear vínculos profundos con otras y otros jóvenes,
+              valorar el mundo, permitiendo generar conciencia y un profundo interés del medio ambiente.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACTIVIDADES Y FINANCIAMIENTO -->
+  <section id="actividades" class="section">
+    <div class="container">
+      <h2 class="section__title">Actividades y financiamiento</h2>
+      <div class="activities">
+        <div class="activity">
+          <span class="activity__title">Actividades </span>
+          <p>Desarrollamos actividades como:</p>
+          <p>- Armado de campamento</p>
+          <p>- Orientación con brújula</p>
+          <p>- Seguimiento de pistas</p>
+          <p>- Contrucciones y amarres</p>
+          <p>- Proyectos de servicios comunitarios</p>
+          <p>- Pistas y claves</p>
+          <p>- Cocina</p>
+          <p>- Nudos y amarres</p>
+          <p>Y mucho más...</p>
+        </div>
+        <div class="activity">
+          <span class="activity__title">Financiamiento</span>
+          <p>Como grupo comprendemos el esfuerzo que conlleva la vida scout, por lo que realizamos distintas actividades
+            económicas por unidad para financiar las necesdades de nuestros niiños niñas y jóvenes
+          </p>
+
+        </div>
+        <div class="activity">
+          <span class="activity__title">Costos</span>
+          <p>Cuota mensual: $9.000</p>
+          <p>Inscripción anual: $17.000</p>
+          <p>Esto cubre:</p>
+          <p>- Pañolin de grupo</p>
+          <p>- Insignias nacionales y de grupo</p>
+          <p>- Seguro Scout</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="section section--alt">
+    <div class="container contact">
+      <div class="contact__info">
+        <h2 class="section__title">Contáctanos</h2>
+        <p>Si quieres saber más sobre nosotros, te invito a contactarnos</p>
+        <ul class="contact__list">
+          <li>📍 Liceo Humberto Acosta Gay, El Monte</li>
+          <li>📞 9-9999 9999</li>
+          <li>✉️ ggysc.choyun.mapu@gmail.com</li>
+          <li>🕒 11:00 a 13:00</li>
+          
+        </ul>
+      </div>
+
+      <form class="contact__form" id="contactForm">
+        <input type="text" name="nombre" placeholder="Tu nombre" required>
+        <input type="email" name="email" placeholder="Tu correo" required>
+        <input type="tel" name="telefono" placeholder="Tu teléfono">
+        <textarea name="mensaje" rows="4" placeholder="¿En qué te podemos ayudar?" required></textarea>
+        <button type="submit" class="btn btn--primary">Enviar mensaje</button>
+        <p class="form-note" id="formNote"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; <span id="year"></span> Choyün Mapu. Todos los derechos reservados.</p>
+      <p class="footer__credit">Sitio desarrollado por [TU NOMBRE / MARCA]</p>
+    </div>
+  </footer>
+
+  <script src="common.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

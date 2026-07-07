@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pistas y claves | Choyün Mapu</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- HEADER / NAV -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="../index.html#inicio" class="logo"><img src="../assets/general/logo.jpg" alt="Logo Grupo Guías y Scouts Choyün Mapu" class="logo__img"> Choyün Mapu</a>
+      <nav class="nav" id="nav">
+        <a href="../index.html#inicio">Inicio</a>
+        <div class="nav-item dropdown">
+          <button class="dropdown__toggle" aria-expanded="false">
+            Unidades <span class="dropdown__arrow">▾</span>
+          </button>
+          <div class="dropdown__menu">
+            <a href="../unidades/manada-lince.html">Manada Lince</a>
+            <a href="../unidades/bandada-omilen-antu-nehuen.html">Bandada Omilen Antu Nehuen</a>
+            <a href="../unidades/compania-dona-javiera-carrera.html">Compañía Doña Javiera Carrera</a>
+            <a href="../unidades/tropa-aucapan.html">Tropa Aucapan</a>
+            <a href="../unidades/avanzada-namunchoyke.html">Avanzada Namunchoyke</a>
+            <a href="../unidades/clan-caufolikan.html">Clan Caufolikan</a>
+          </div>
+        </div>
+        <a href="../index.html#nosotros">Sobre Nosotros</a>
+        <div class="nav-item dropdown">
+          <button class="dropdown__toggle" aria-expanded="false">
+            Actividades <span class="dropdown__arrow">▾</span>
+          </button>
+          <div class="dropdown__menu">
+            <a href="armado-de-campamento.html">Armado de campamento</a>
+            <a href="orientacion-con-brujula.html">Orientación con brújula</a>
+            <a href="seguimiento-de-pistas.html">Seguimiento de pistas</a>
+            <a href="contrucciones-y-amarres.html">Contrucciones y amarres</a>
+            <a href="proyectos-de-servicios-comunitarios.html">Proyectos de servicios comunitarios</a>
+            <a href="pistas-y-claves.html">Pistas y claves</a>
+            <a href="cocina.html">Cocina</a>
+            <a href="nudos-y-amarres.html">Nudos y amarres</a>
+          </div>
+        </div>
+        <a href="../index.html#contacto">Contacto</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero hero--unit">
+    <div class="container hero__inner">
+      <h1>Pistas y claves</h1>
+      <p class="hero__subtitle">[Breve descripción]</p>
+    </div>
+  </section>
+
+  <!-- DESCRIPCIÓN -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section__title">Sobre la actividad</h2>
+      <p class="unit-description">
+        [Descripción breve de la actividad: en qué consiste, objetivos y a qué unidades está dirigida]
+      </p>
+    </div>
+  </section>
+
+  <!-- GALERÍA -->
+  <section class="section section--alt">
+    <div class="container">
+      <h2 class="section__title">Galería de fotos</h2>
+      <div class="gallery" id="gallery">
+        <img src="../assets/general/placeholder-foto.svg" alt="Foto Pistas y claves 1" class="gallery__img">
+        <img src="../assets/general/placeholder-foto.svg" alt="Foto Pistas y claves 2" class="gallery__img">
+        <img src="../assets/general/placeholder-foto.svg" alt="Foto Pistas y claves 3" class="gallery__img">
+        <img src="../assets/general/placeholder-foto.svg" alt="Foto Pistas y claves 4" class="gallery__img">
+        <img src="../assets/general/placeholder-foto.svg" alt="Foto Pistas y claves 5" class="gallery__img">
+        <img src="../assets/general/placeholder-foto.svg" alt="Foto Pistas y claves 6" class="gallery__img">
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO ENCARGADO/A -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section__title">Encargado/a de la actividad</h2>
+      <ul class="contact__list" style="text-align:center; list-style:none;">
+        <li>🧑‍🏫 [Nombre del/la encargado/a]</li>
+        <li>📞 [Teléfono / WhatsApp]</li>
+        <li>✉️ [Correo de contacto]</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; <span id="year"></span> Choyün Mapu. Todos los derechos reservados.</p>
+      <p class="footer__credit">Sitio desarrollado por [TU NOMBRE / MARCA]</p>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox">
+    <span class="lightbox__close" id="lightboxClose">&times;</span>
+    <img src="" alt="" id="lightboxImg" class="lightbox__img">
+  </div>
+
+  <script src="../common.js"></script>
+  <script src="../unidades/unidad.js"></script>
+</body>
+</html>
